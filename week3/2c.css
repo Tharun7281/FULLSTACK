@@ -1,0 +1,16 @@
+.block {
+    display: block;
+    background-color: lightblue;
+}
+
+.inline {
+    display: inline;
+    background-color: lightgreen;
+}
+
+.inline-block {
+    display: inline-block;
+    background-color: lightpink;
+    width: 150px;
+    height: 100px;
+}
